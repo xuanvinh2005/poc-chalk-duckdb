@@ -1,0 +1,12 @@
+{
+  "name": "@duckdb/duckdb-wasm",
+  "version": "1.29.2",
+  "author": "Your Name <email@example.com>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "description": ""
+}
